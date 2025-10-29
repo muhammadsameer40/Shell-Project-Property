@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+
+    "outDir": "dist-ts",       // ✅ compiled files alag folder me jayengi
+    "noEmit": true,            // ✅ Vite khud transpile karega, tsc se emit nahi karna
+    "types": ["vite/client"]
+  },
+  "include": ["src"]
+}
